@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <!-- ============================================================
+       She Can Foundation — NGO Landing Page
+       Author  : Internship Project
+       Stack   : Pure HTML · CSS · Vanilla JS (single file)
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>She Can Foundation</title>
+
+  <!-- Google Fonts: Display + Body pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <div class="navbar-inner">
+
+          <!-- Logo -->
+          <a href="#" class="logo" aria-label="She Can Foundation home">
+            <div class="logo-icon" aria-hidden="true">♀</div>
+            She Can Foundation
+          </a>
+
+          <!-- Desktop navigation links -->
+          <ul class="nav-links" role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#impact">Impact</a></li>
+            <li><a href="#join">Join Us</a></li>
+          </ul>
+
+          <!-- Controls: dark mode toggle + hamburger -->
+          <div class="nav-right">
+            <button
+              class="theme-btn"
+              id="themeToggle"
+              aria-label="Toggle dark mode"
+              title="Toggle dark / light mode"
+            ></button>
+            <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+
+        </div><!-- /.navbar-inner -->
+
+        <!-- Mobile nav panel (hidden by default) -->
+        <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+          <a href="#about" class="mobile-link">About</a>
+          <a href="#impact" class="mobile-link">Impact</a>
+          <a href="#join" class="mobile-link">Join Us</a>
+        </nav>
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <main>
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-inner">
+
+          <!-- Left column: text + CTAs -->
+          <div class="hero-text">
+
+            <div class="hero-eyebrow reveal">
+              <span class="dot"></span>
+              <span>Empowering Women Worldwide</span>
+            </div>
+
+            <!-- Main heading — the one required "heading" -->
+            <h1 class="hero-heading reveal">
+              Every Woman
+              <em>Deserves to</em>
+              Rise & Thrive
+            </h1>
+
+            <p class="hero-sub reveal">
+              She Can Foundation believes in unlocking the limitless
+              potential of women through education, mentorship,
+              and community — because when one woman rises,
+              she lifts the world with her.
+            </p>
+
+            <!-- CTA buttons — required "one button" is the primary -->
+            <div class="hero-cta reveal">
+              <button class="btn-primary" onclick="scrollToSection('join')" aria-label="Join Our Mission">
+                <span>♡</span> Join Our Mission
+              </button>
+              <button class="btn-ghost" onclick="scrollToSection('about')" aria-label="Learn more about us">
+                Learn More →
+              </button>
+            </div>
+
+            <!-- Micro stats strip -->
+            <div class="hero-stats reveal-group">
+              <div class="stat-item">
+                <div class="stat-number">12K+</div>
+                <div class="stat-label">Women Supported</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">48</div>
+                <div class="stat-label">Countries Reached</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">96%</div>
+                <div class="stat-label">Success Rate</div>
+              </div>
+            </div>
+          </div><!-- /.hero-text -->
+
+          <!-- Right column: hero image — required "one image" -->
+          <div class="hero-image-wrap reveal">
+            <div class="hero-circle" aria-hidden="true"></div>
+            <div class="hero-image-card">
+              <!--
+                Using a high-quality photo from Unsplash (free to use).
+                Replace this src with a local image for production.
+              -->
+              <img
+                src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=900&auto=format&fit=crop&q=80"
+                alt="A confident woman symbolising empowerment and opportunity"
+                loading="eager"
+              />
+            </div>
+
+            <!-- Floating badge over image -->
+            <div class="hero-badge" aria-label="Award badge">
+              <div class="badge-icon">🏆</div>
+              <div class="badge-text">
+                <strong>Top NGO 2024</strong>
+                <span>Global Impact Award</span>
+              </div>
+            </div>
+          </div><!-- /.hero-image-wrap -->
+
+        </div><!-- /.hero-inner -->
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         ABOUT SECTION
+         ============================================================ -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-inner">
+
+          <!-- Left: image with decorative offset border -->
+          <div class="about-img-wrap reveal">
+            <div class="about-img-main">
+              <img
+                src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=800&auto=format&fit=crop&q=80"
+                alt="Women collaborating in a workshop or educational setting"
+                loading="lazy"
+              />
+            </div>
+            <!-- Accent years-badge -->
+            <div class="about-mini-card">
+              <div class="big">10</div>
+              <div class="small">Years of<br/>Impact</div>
+            </div>
+          </div>
+
+          <!-- Right: text content -->
+          <div class="about-content">
+            <span class="section-tag reveal">Our Story</span>
+            <h2 class="section-heading reveal" id="about-heading">
+              Building a World Where <em>No Woman</em> Is Left Behind
+            </h2>
+
+            <p class="reveal">
+              Founded in 2014 by a group of passionate advocates, She Can Foundation
+              was born from a simple but powerful belief: every woman, regardless of
+              where she comes from, deserves the opportunity to write her own story.
+            </p>
+            <p class="reveal">
+              We deliver grassroots programs in education, skill-building, and leadership
+              across underserved communities — from rural villages to urban centres —
+              creating a ripple effect of change that echoes through generations.
+            </p>
+
+            <!-- Mission pillars cards -->
+            <div class="pillars reveal-group">
+              <div class="pillar-card">
+                <div class="pillar-icon">📚</div>
+                <div class="pillar-title">Education</div>
+                <div class="pillar-desc">Scholarships & digital literacy for underprivileged girls.</div>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon">🤝</div>
+                <div class="pillar-title">Mentorship</div>
+                <div class="pillar-desc">Connecting women with leaders who've walked the path.</div>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon">💼</div>
+                <div class="pillar-title">Livelihood</div>
+                <div class="pillar-desc">Micro-grants & vocational training for economic freedom.</div>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon">🌱</div>
+                <div class="pillar-title">Community</div>
+                <div class="pillar-desc">Safe spaces and peer networks to grow and thrive together.</div>
+              </div>
+            </div>
+          </div><!-- /.about-content -->
+
+        </div><!-- /.about-inner -->
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         IMPACT SECTION
+         ============================================================ -->
+    <section class="impact" id="impact" aria-labelledby="impact-heading">
+      <div class="container">
+        <div class="impact-header reveal">
+          <span class="section-tag">By The Numbers</span>
+          <h2 class="section-heading" id="impact-heading">
+            A Decade of <em>Measurable</em> Change
+          </h2>
+          <p>Our impact isn't measured in programmes alone — it's measured in lives transformed, dreams fulfilled, and futures rewritten.</p>
+        </div>
+
+        <div class="impact-grid reveal-group">
+          <div class="impact-card">
+            <div class="impact-emoji">👩‍🎓</div>
+            <div class="impact-number" data-count="12400">0</div>
+            <div class="impact-label">Women Educated</div>
+          </div>
+          <div class="impact-card">
+            <div class="impact-emoji">🌍</div>
+            <div class="impact-number" data-count="48">0</div>
+            <div class="impact-label">Countries Reached</div>
+          </div>
+          <div class="impact-card">
+            <div class="impact-emoji">🏫</div>
+            <div class="impact-number" data-count="320">0</div>
+            <div class="impact-label">Programmes Launched</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         CTA SECTION — "Join Our Mission" banner
+         ============================================================ -->
+    <section class="cta-section" id="join" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2 id="cta-heading">Ready to Make a Difference?</h2>
+          <p>
+            Whether you volunteer, donate, or simply spread the word —
+            every action counts. Together, we are unstoppable.
+          </p>
+          <!-- The required "one button" (also present in the hero for UX) -->
+          <button class="btn-white" onclick="alert('Thank you for your interest! We\'ll be in touch soon. 💛')" aria-label="Join Our Mission — Sign up">
+            🌟 Join Our Mission
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- /main -->
+
+
+  <!-- ============================================================
+       FOOTER — required element
+       ============================================================ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <a href="#" class="logo" aria-label="She Can Foundation">
+            <div class="logo-icon" aria-hidden="true">♀</div>
+            She Can Foundation
+          </a>
+          <p>Empowering women through education, mentorship, and community since 2014.</p>
+          <!-- Social icons -->
+          <div class="social-row" aria-label="Social media links">
+            <a class="social-icon" href="#" aria-label="Follow us on Twitter">𝕏</a>
+            <a class="social-icon" href="#" aria-label="Follow us on Instagram">📷</a>
+            <a class="social-icon" href="#" aria-label="Follow us on LinkedIn">in</a>
+            <a class="social-icon" href="#" aria-label="Follow us on Facebook">f</a>
+          </div>
+        </div>
+
+        <!-- Quick links column -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#about">About Us</a>
+          <a href="#impact">Our Impact</a>
+          <a href="#join">Get Involved</a>
+          <a href="#">Donate</a>
+        </div>
+
+        <!-- Contact column -->
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:hello@shecancfoundation.org">hello@shecan.org</a>
+          <a href="tel:+11234567890">+1 (123) 456-7890</a>
+          <a href="#">123 Empowerment Ave,<br/>New York, NY 10001</a>
+        </div>
+
+      </div><!-- /.footer-inner -->
+
+      <!-- Copyright bar — required "Footer" element -->
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> <strong>She Can Foundation</strong>. All rights reserved.</p>
+        <p>
+          Made with ♡ to uplift every woman · <a href="#">Privacy Policy</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+       — Dark mode toggle
+       — Hamburger / mobile menu
+       — Scroll-reveal (IntersectionObserver)
+       — Animated counters
+       — Smooth scroll utility
+       ============================================================ -->
+  <script src="script.js"></script>
+
+</body>
+</html>
